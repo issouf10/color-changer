@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+}
+
+.container {
+    text-align: center; /* Centre le contenu textuel et les éléments inline */
+    margin-top: 100px;  /* Espacement supérieur */
+    padding: 20px;
+}
+
+#color-box {
+    width: 300px;       /* Largeur fixe */
+    height: 200px;      /* Hauteur fixe */
+    margin: 30px auto;  /* Centre la boîte horizontalement */
+    background-color: #e0e0e0; /* Couleur par défaut */
+    border: 4px solid #333;
+    border-radius: 12px;
+    transition: background-color 0.4s ease; /* Transition fluide */
+}
+
+#change-color-btn {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+#change-color-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); /* Effet de grossissement au survol */
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+#change-color-btn:active {
+    transform: scale(0.98); /* Effet de clic */
+}
